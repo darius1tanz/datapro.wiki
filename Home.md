@@ -25,3 +25,6 @@ http://www.innovationplans.com/idesign/bemax/particles.html
 
 
 http://demo.themewagon.com/preview/bizze-free-bootstrap-4-html5-professional-business-website-template
+
+
+https://1stwebdesigner.com/responsive-html-templates/
